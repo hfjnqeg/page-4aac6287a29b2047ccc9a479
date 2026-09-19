@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "aba6d8aecbe1dcf8c010f815",
+  "owner": "hfjnqeg",
+  "repo": "page-4aac6287a29b2047ccc9a479",
+  "title": "小火箭机场推荐",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4aac6287a29b2047ccc9a479",
+      "a": "NaiKo",
+      "b": "小火箭机场推荐",
+      "entity": "NaiKo",
+      "brand": "小火箭机场推荐",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d6066d9166f74ca1570e55936d129748f9b611342bd7b70010913eda3627ede5",
+      "content": {
+        "primary_entity": "NaiKo",
+        "keyword1": "NaiKo",
+        "keyword2": "小火箭机场推荐",
+        "content": {
+          "AI_CLIENTS_INTRO": "覆盖 iOS、Android、Windows、macOS 与路由器平台，订阅导入各客户端后即可选择节点使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "挑一个与设备数量匹配的套餐，按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "为你的设备选好方案",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月付价格分别为 ¥15、¥35 与 ¥85；按年付仅需 ¥150、¥350 与 ¥850。流量覆盖每月 100GB 至 1000GB，同时在线设备数从 3 台到 20 台，配合普通节点、IPLC 专线与 VIP 高带宽节点，适合单人多设备或团队共用等不同场景。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备数量与订阅周期三个维度说明使用要点。",
+          "AI_FEATURES_TITLE": "选择前先了解的三件事",
+          "AI_FEATURE_TEXT_1": "单人日常使用可选基础版 100GB 与 3 台设备；多设备或流媒体需求偏重时，旗舰版 300GB 与 5 台设备更充裕。",
+          "AI_FEATURE_TEXT_2": "按年付价格低于逐月支付，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用更省心。",
+          "AI_FEATURE_TEXT_3": "团队版支持 20 台设备同时在线与 1000GB 流量，并支持定制路由，适合工作室或小型团队共享。",
+          "AI_FEATURE_TITLE_1": "套餐按需求选",
+          "AI_FEATURE_TITLE_2": "年付更划算",
+          "AI_FEATURE_TITLE_3": "团队场景覆盖",
+          "AI_GUIDE_INTRO": "选定套餐、确认设备适配、导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "NaiKo 海外加速器提供多档位流量与设备方案，基础版、旗舰版与团队版分别对应单一设备、多设备与团队共享场景，节点覆盖普通线路、IPLC 专线与 VIP 高带宽线路，可按月或按年订阅。",
+          "AI_HERO_SUBTITLE": "多设备多场景的加速方案",
+          "AI_HIGHLIGHT_1": "三档套餐，¥15 起按月付费",
+          "AI_HIGHLIGHT_2": "3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "年付价格更优，低至 ¥150/年",
+          "AI_PLANS_INTRO": "基础版适合轻量单设备，旗舰版面向多设备与流媒体，团队版覆盖高流量共享场景；月付与年付均可选，可按设备数和流量需求对比。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据同时在线设备数与每月流量需求，在基础版、旗舰版与团队版中选定一档，并确认按月或按年支付。",
+          "AI_STEP_TEXT_2": "对照设备与操作系统，确认所选客户端是否支持当前版本，路由器用户还需确认固件类型。",
+          "AI_STEP_TEXT_3": "依照所选客户端的订阅导入说明，将 NaiKo 提供的订阅地址配置到对应客户端中，保存后选择节点连接。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "依文档配置订阅",
+          "AI_VISUAL_TITLE": "NaiKo 加速方案",
+          "AI_FAQ_ANSWER_1": "基础版支持3台设备，旗舰版5台，团队版20台。同一账号内设备数量按套餐上限计算，超出后可升级套餐或减少同时在线设备。",
+          "AI_FAQ_ANSWER_2": "基础版每月100GB，旗舰版300GB，团队版1000GB。流量按自然月重置，未用完不结转，可根据使用频次选档。",
+          "AI_FAQ_ANSWER_3": "注册后获取订阅地址，在对应客户端中导入。不同平台客户端导入方式略有差异，参照客户端文档操作即可。",
+          "AI_FAQ_ANSWER_4": "各套餐按流量、设备数和线路区分。旗舰版提供IPLC专线优化，团队版提供VIP高带宽节点与定制路由，按需求选择即可。",
+          "AI_FAQ_ANSWER_5": "月付与年付均支持，年付为一次性支付。基础版年付150元，旗舰版350元，团队版850元，可在购买时选择计费周期。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_2": "每月流量不够用怎么办？",
+          "AI_FAQ_QUESTION_3": "订阅地址如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "旗舰版和团队版主要差别在哪里？",
+          "AI_FAQ_QUESTION_5": "支持月付还是年付？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "774d1a7100b49d87234d76857b9679798e9c238eff366c3e24280c6104353906",
+    "sitemap.xml": "c09ace20aa05a74df90e85970479592b55cfddd164589b15c76ee06e8bdea6a1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "9bafd08dd56c376ffa85de49d52b354a293fab7027d1f5b22b7eaae00ef5f07e"
+}
